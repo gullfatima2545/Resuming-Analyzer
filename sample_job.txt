@@ -1,0 +1,5 @@
+Job Title: Junior Data Analyst
+
+We need a Junior Data Analyst with Python, SQL, and Power BI.
+The person should know Excel, Pandas, and Machine Learning.
+Experience with dashboards and Tableau is a plus.

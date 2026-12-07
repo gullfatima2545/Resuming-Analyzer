@@ -1,0 +1,17 @@
+Ayesha Khan
+Email: ayesha.khan@example.com | Phone: 0300-1234567
+
+EDUCATION
+BS Data Science, Emerson University Multan, 2023 - 2027
+
+SKILLS
+Python, SQL, Power BI, Excel, Machine Learning, Pandas
+
+EXPERIENCE
+Data Analyst Intern, ABC Company, 2026
+- Made dashboards in Power BI
+- Cleaned data in Python and SQL
+- Wrote reports in Excel
+
+PROJECTS
+Sales Forecasting Dashboard using Python and Power BI
